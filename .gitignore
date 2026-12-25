@@ -1,7 +1,6 @@
 # intermediates that the scripts regenerate; never commit them
 raw_data/
 analysis/
-output/
 *.bam
 *.vcf
 *.vcf.gz

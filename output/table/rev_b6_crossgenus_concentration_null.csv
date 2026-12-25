@@ -1,0 +1,5 @@
+quantity,observed,null_mean,null_lo95,null_hi95,note
+share of rho in top 5% pairs by contribution,0.4565662801748,0.45412934718687,0.411756420706625,0.510835608713941,"null = Gaussian copula, same n and rho, 200 sims (calibration, not a test of the data)"
+rho after removing top 1% by contribution,0.249955550536044,0.248824665339328,0.212570315975877,0.277430350080251,"null = Gaussian copula, same n and rho, 200 sims (calibration, not a test of the data)"
+rho after removing top 5% by contribution,0.170399933691165,0.169685091112127,0.131599288302803,0.2010803938594,"null = Gaussian copula, same n and rho, 200 sims (calibration, not a test of the data)"
+rho after removing top 10% by contribution,0.0750446890444613,0.073790514585833,0.034726565802257,0.108666236050961,"null = Gaussian copula, same n and rho, 200 sims (calibration, not a test of the data)"

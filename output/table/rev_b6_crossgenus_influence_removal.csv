@@ -1,0 +1,9 @@
+removal,n_removed,n_left,rho_after,overall_rho,overall_n
+top 1% by abs_influence,33,3262,0.303453263178666,0.271002802801298,3295
+top 5% by abs_influence,165,3130,0.367510545512613,0.271002802801298,3295
+top 10% by abs_influence,330,2965,0.352292494482227,0.271002802801298,3295
+top 1% by influence,33,3262,0.24992177417424,0.271002802801298,3295
+top 5% by influence,165,3130,0.170094942940338,0.271002802801298,3295
+top 10% by influence,330,2965,0.0744850722377951,0.271002802801298,3295
+top 5% by |influence|: share of total Spearman statistic (sum of rank-product contributions / rho),165,,-0.210953916244439,0.271002802801298,3295
+top 5% by contribution (upper bound for any 5% of pairs): share of total,165,,0.4565662801748,0.271002802801298,3295
